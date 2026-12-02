@@ -8,3 +8,5 @@ dist
 .vercel
 supabase/.access-token
 design/originais
+.wrangler
+.dev.vars*
